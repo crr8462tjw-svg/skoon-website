@@ -411,7 +411,14 @@ section[id] {
   font-size: 0.95rem;
 }
 
+.wa-status a,
+.fit-note a {
+  color: var(--gold-logo);
+  text-underline-offset: 0.18em;
+}
+
 .btn {
+  position: relative;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -717,7 +724,7 @@ h2 {
   margin-bottom: 0.15rem;
 }
 
-.contact-list a {
+.contact-list a:not(.btn) {
   color: var(--ink);
   text-decoration: none;
   border-bottom: 1px solid rgba(156, 130, 80, 0.45);
@@ -736,6 +743,12 @@ h2 {
 
 .wa-inline .btn-line small {
   color: var(--gold-ink);
+}
+
+.wa-inline .btn-line:hover,
+.wa-inline .btn-line:hover small {
+  color: var(--ink);
+  border-color: var(--gold-ink);
 }
 
 .form {
@@ -889,7 +902,7 @@ textarea:focus {
 }
 
 .footer-links a:hover,
-.contact-list a:hover {
+.contact-list a:not(.btn):hover {
   color: var(--gold-ink);
 }
 

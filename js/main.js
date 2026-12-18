@@ -42,16 +42,6 @@
     });
   }
 
-  document.querySelectorAll("[data-whatsapp-placeholder]").forEach(function (button) {
-    button.addEventListener("click", function () {
-      var note = document.getElementById(button.getAttribute("aria-describedby"));
-      if (note) {
-        note.hidden = false;
-        note.focus();
-      }
-    });
-  });
-
   var form = document.getElementById("enquiry-form");
   if (!form) return;
 
